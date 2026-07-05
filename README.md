@@ -119,7 +119,7 @@ Potential extensions for this project include:
 
 Master's in Smart Manufacturing & AI
 
-NIT Manipur | NAMTECH
+NAMTECH
 
 ---
 
